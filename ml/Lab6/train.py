@@ -50,7 +50,6 @@ model = models.Sequential([
     layers.RandomFlip("horizontal"),
     layers.RandomRotation(0.1),
 
-    # Сверточные блоки
     layers.Conv2D(32, (3, 3), activation="relu", padding="same"),
     layers.MaxPooling2D((2, 2)),
 
